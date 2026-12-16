@@ -1,0 +1,16 @@
+wiki_ticker,action,yahoo_symbol,reason
+FB,rename,META,Facebook renamed Meta Platforms in 2022; Yahoo FB is now an ETF
+Q,rename,IQV,QuintilesIMS renamed IQVIA in 2017; Yahoo Q is now Qnity Electronics
+RE,rename,EG,Everest Re Group renamed Everest Group in 2023
+FLT,rename,CPAY,FleetCor renamed Corpay in 2024
+CDAY,rename,DAY,Ceridian renamed Dayforce in 2024
+WLTW,rename,WTW,Willis Towers Watson changed ticker to WTW in 2022
+FBHS,rename,FBIN,Fortune Brands Home & Security renamed Fortune Brands Innovations in 2022
+HFC,rename,DINO,HollyFrontier became HF Sinclair in 2022
+ADS,rename,BFH,Alliance Data renamed Bread Financial in 2022
+MMI,exclude,,Motorola Mobility was acquired; Yahoo MMI is now Marcus & Millichap
+CSRA,exclude,,CSRA was acquired; Yahoo CSRA is now an ETF
+INFO,exclude,,IHS Markit was acquired; Yahoo INFO is now an ETF
+ANSS,exclude,,Ansys was acquired; Yahoo ANSS is now an ETF
+SATS,exclude,,Yahoo SATS now reads Strive Inc; identity with EchoStar not verified
+NWSA,exclude,,Row mixes 21st Century Fox and the 2013 News Corp spin-off; ambiguous

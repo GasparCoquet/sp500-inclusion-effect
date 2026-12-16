@@ -1,0 +1,4 @@
+data/
+drill/
+__pycache__/
+*.pyc
